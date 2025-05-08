@@ -10,4 +10,4 @@ finnish zone(maybe forrest or city street)
 
 swinging gate
 
-graves
+pickup objects
