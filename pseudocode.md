@@ -1,9 +1,8 @@
 player collides with object
 
-object is destroyed
+object destroyed counter up by 1
 
-counter goes up by 1 
+wall starts closing
+player collects all 6 => player gets to exit => player wins
 
-when counter is above 3 second half of the maze opens
-
-when at 6 exit path opens
+player doesnt collect all 6/ doesnt get to exit befor wall gets to player => player dies
