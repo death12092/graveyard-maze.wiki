@@ -1,5 +1,6 @@
 mecanics i plan on using are:
-spawning an enemey
+
+wall to kill player
 
 exit button
 
